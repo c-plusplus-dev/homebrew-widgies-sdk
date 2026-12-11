@@ -1,9 +1,7 @@
 class WidgiesSdk < Formula
   desc "Widgies SDK for creating widgets for Widgies"
   homepage "https://github.com/c-plusplus-dev/Widgies"
-  head "https://github.com/c-plusplus-dev/Q-Tip.git", branch: "main"
-  sha256 "e488c23c61fab46746dd7ca4b1defcb9a778c8bfa5aa72561e50fca109482035"
-  license "MIT"
+  head "https://github.com/c-plusplus-dev/Widgies.git", branch: "main"
 
   depends_on "cmake"
 
