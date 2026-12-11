@@ -1,4 +1,4 @@
-class WidgiesSDK < Formula
+class WidgiesSdk < Formula
   desc "Widgies SDK for creating widgets for Widgies"
   homepage "https://github.com/c-plusplus-dev/Widgies"
   head "https://github.com/c-plusplus-dev/Q-Tip.git", branch: "main"
